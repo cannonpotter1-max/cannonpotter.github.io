@@ -1,0 +1,295 @@
+:root {
+    --byu-navy: #003366;
+    --byu-blue: #004a8d;
+    --text-dark: #1a1a1a;
+    --text-muted: #6c757d;
+    --bg-light: #f8f9fa;
+    --bg-white: #ffffff;
+    --border-color: #dee2e6;
+    --accent-light: #e9ecef;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--byu-navy);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 0.75rem 2rem;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--bg-white) !important;
+    letter-spacing: 0.5px;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+    color: var(--bg-white) !important;
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--byu-navy) 0%, var(--byu-blue) 100%);
+    color: var(--bg-white);
+    padding: 5rem 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-section .lead {
+    font-size: 1.3rem;
+    opacity: 0.95;
+    margin-bottom: 0.5rem;
+}
+
+.hero-section .subtitle {
+    font-size: 1.1rem;
+    opacity: 0.85;
+    margin-bottom: 2rem;
+}
+
+.btn-primary {
+    background-color: var(--bg-white);
+    border-color: var(--bg-white);
+    color: var(--byu-navy);
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--bg-light);
+    border-color: var(--bg-light);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-outline-primary {
+    color: var(--bg-white);
+    border-color: var(--bg-white);
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--bg-white);
+    color: var(--byu-navy);
+}
+
+/* Highlight Cards */
+.highlight-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.highlight-card {
+    background: var(--bg-white);
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--byu-blue);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.highlight-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 16px rgba(0, 51, 102, 0.15);
+}
+
+.highlight-card h5 {
+    color: var(--byu-navy);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.highlight-card p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* Resume Styles */
+.resume-header {
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid var(--byu-blue);
+}
+
+.resume-header h1 {
+    color: var(--byu-navy);
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.resume-section {
+    margin-bottom: 3rem;
+    background: var(--bg-white);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+    color: var(--byu-navy);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--byu-blue);
+}
+
+.resume-item {
+    margin-bottom: 2rem;
+}
+
+.resume-item h5 {
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.resume-item .text-muted {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.resume-details {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 0.75rem;
+}
+
+.resume-details li {
+    padding-left: 1.5rem;
+    margin-bottom: 0.5rem;
+    position: relative;
+    color: var(--text-dark);
+}
+
+.resume-details li:before {
+    content: "▪";
+    position: absolute;
+    left: 0;
+    color: var(--byu-blue);
+    font-weight: bold;
+}
+
+.skill-category {
+    color: var(--byu-navy);
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    display: block;
+}
+
+.skill-list {
+    list-style: none;
+    padding: 0;
+}
+
+.skill-list li {
+    padding: 0.5rem 0;
+    color: var(--text-dark);
+}
+
+.skill-list li:before {
+    content: "→ ";
+    color: var(--byu-blue);
+    font-weight: bold;
+    margin-right: 0.5rem;
+}
+
+.competencies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.competency-tag {
+    background-color: var(--byu-blue);
+    color: var(--bg-white);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--byu-navy);
+    color: var(--bg-white);
+    text-align: center;
+    padding: 2rem;
+    margin-top: auto;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section .lead {
+        font-size: 1.1rem;
+    }
+    
+    .btn-primary, .btn-outline-primary {
+        padding: 0.6rem 1.5rem;
+        font-size: 0.95rem;
+        margin: 0.5rem 0;
+        width: 100%;
+    }
+    
+    .highlight-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .resume-section {
+        padding: 1.5rem;
+    }
+    
+    .resume-item {
+        margin-bottom: 1.5rem;
+    }
+}
